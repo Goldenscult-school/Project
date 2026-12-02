@@ -7,10 +7,10 @@ de website gaat over een create add-ons en mods van minecraft met downloadbare s
 
 bugs:
 some boxes might be bigger than others with smaller screen sizes 
-box color contact
+box color contact and radius
 footer color
-
-
+footer link
+divs fixen 
 
 
 
