@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --row-gap: 10px;
+  --column-gap: 10px;
+  --column-padding: 10px;
+}
+
+body {
+  background-color: #f9dda5;
+  color: #2b1d12;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  z-index: 1000;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding-top: 50px;
+  /* Adjust this value based on the height of your header */
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.footer {
+  margin-top: 5px;
+  text-align: center;
+  padding: 24px 30px;
+}
+
+.footer .row {
+  justify-content: center;
+}
+
+.footer .col-12 {
+  justify-content: center;
+}
+
+.footer p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+
+[class^="col-"] {
+  padding: var(--column-padding);
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  align-items: center;
+  border: 1px solid #000;
+}
+
+.col-1 {
+  flex-grow: 0;
+  flex-basis: 8.33%;
+  border-radius: 0px 0px 10px 10px;
+  border-top: 0px;
+  background-color: #c9722f;
+  justify-content: center;
+}
+
+.col-2 {
+  flex-grow: 0;
+  flex-basis: 16.67%;
+}
+
+.col-3 {
+  flex-grow: 0;
+  flex-basis: 25%;
+}
+
+.col-4 {
+  flex-grow: 0;
+  flex-basis: 33.33%;
+}
+
+.col-5 {
+  flex-grow: 0;
+  flex-basis: 41.67%;
+}
+
+.col-6 {
+  flex-grow: 0;
+  flex-basis: 50%;
+}
+
+.col-7 {
+  flex-grow: 0;
+  flex-basis: 58.33%;
+}
+
+.col-8 {
+  flex-grow: 0;
+  flex-basis: 66.67%;
+}
+
+.col-9 {
+  flex-grow: 0;
+  flex-basis: 75%;
+}
+
+.col-10 {
+  flex-grow: 0;
+  flex-basis: 83.33%;
+}
+
+.col-11 {
+  flex-grow: 0;
+  flex-basis: 91.67%;
+}
+
+.col-12 {
+  flex-grow: 0.5;
+  width: 80%;
+  flex-basis: 100%;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 1px 1px;
+  border: 1px solid #000000;
+  border-radius: 8px;
+  background-color: #c9722f;
+  color: #f9dda5;
+
+}
+
+.link-box {
+  display: inline-block;
+  border: 2px solid #c9722f;
+  border-radius: 8px;
+  background-color: #c9722f;
+  color: #f9dda5;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #885406;
+  border-radius: 5px;
+}
+
+
+::-webkit-scrollbar-thumb {
+  background: #ce871d;
+  border-radius: 5px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e16704;
+}
